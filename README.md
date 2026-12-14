@@ -6,7 +6,9 @@
 
 ## 视频
 
-[在哔哩哔哩观看动态总谱](https://www.bilibili.com/video/BV1k4CXz2EfB/) · [Google Drive 版本](https://drive.google.com/file/d/1WmRI9ADVWFxvcHVLknDQujwihq1psPe4/view?usp=drivesdk)
+[在哔哩哔哩观看动态总谱](https://www.bilibili.com/video/BV1k4CXz2EfB/) · [Google Drive 压缩版](https://drive.google.com/file/d/1J9JlRXQUXCtvVD7aXqNxExgzbMp4XPFc/view?usp=drivesdk)
+
+1080p 30fps 压缩版约 32.2 MiB，仓库中也有分片，参见 `Video/compressed/README.md`。Google Drive 文件的访问权限由其所有者管理。
 
 外部网页可使用以下嵌入代码。GitHub README 通常会过滤 iframe，仓库页面请使用上面的链接。
 
