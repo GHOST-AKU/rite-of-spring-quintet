@@ -42,4 +42,3 @@ GitHub 对音频和 PDF 的显示方式可能随设备变化，若页面无法�
 <iframe src="https://player.bilibili.com/player.html?bvid=BV1k4CXz2EfB&page=1" scrolling="no" frameborder="0" allowfullscreen="true"></iframe>
 ```
 
-[Google Drive 压缩版](https://drive.google.com/file/d/1J9JlRXQUXCtvVD7aXqNxExgzbMp4XPFc/view?usp=drivesdk)保留 1080p、30 fps，访问权限由文件所有者管理。
